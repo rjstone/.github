@@ -10,7 +10,7 @@ Do not open a public issue.
 
 Report using the **Private vulnerability reporting** feature in the Security
 tab in the specific repository with the software or report in my
-[Community Health repo here](https://github.com/rjstone/.github/security/policy).
+[Community Health repo here](https://github.com/rjstone/.github/security).
 
 ## Response Time
 
