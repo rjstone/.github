@@ -1,7 +1,3 @@
-## Profile README
+## My Things
 
-- 🤔 There
-- 💬 Is
-- 📫 Nothing
-- 😄 Here
-- ⚡ Yet
+The [Ultimate Coding Harness Plugin Template](https://github.com/rjstone/harness-plugin-template) - support some or all
