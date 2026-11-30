@@ -1,7 +1,7 @@
 ---
 name: Docs update
 about: Documentation update template
-title: "[Docs]"
+title: "[Docs] "
 labels: ''
 assignees: ''
 
